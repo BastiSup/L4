@@ -1,0 +1,9 @@
+car1 = 56
+car2 = 1234
+car3 = 6709
+car4 = 340
+car5 = 10
+sum = car1+car2+car3+car4+car5
+print("Total number of cars:", sum)
+average = sum/5
+print("Average number of cars:", average)
